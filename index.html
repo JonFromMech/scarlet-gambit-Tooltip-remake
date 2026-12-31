@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scarlet Gambit — Tooltip 1:1 Remake (Free Table)</title>
+  <link rel="stylesheet" href="./src/ui/styles.css">
+</head>
+<body>
+  <main id="app"></main>
+
+  <dialog id="dlg-hands" class="sg-dlg" aria-label="The hands">
+    <header>
+      <h3>The hands</h3>
+      <button type="button" class="sg-btn-sm" data-do="close-dlg">Close</button>
+    </header>
+    <p>From strongest to weakest. Lager Shandy raises a hand's level.</p>
+    <ul id="hands-list" class="sg-hands-list"></ul>
+  </dialog>
+
+  <dialog id="dlg-leave" class="sg-dlg" aria-label="Leave the table">
+    <header>
+      <h3>Leave the table</h3>
+      <button type="button" class="sg-btn-sm" data-do="close-dlg">Close</button>
+    </header>
+    <p>Come back later to resume this saved Free Table run, or stop here to finalize your points.</p>
+    <div class="sg-dlg-actions">
+      <button type="button" class="sg-btn" data-do="quit">Stop here</button>
+      <button type="button" class="sg-btn" data-do="later">Come back later</button>
+      <button type="button" class="sg-btn is-gold" data-do="close-dlg">Stay</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./src/ui/app.mjs"></script>
+</body>
+</html>
